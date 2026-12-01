@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0075-sort-colors) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0069-sqrtx) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
