@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0179-largest-number](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0412-fizz-buzz](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## String Matching
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
@@ -168,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/affan99-spec/Leetcode-Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Linked List
 |  |
